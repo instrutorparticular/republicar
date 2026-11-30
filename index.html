@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Feed de vídeos com ofertas especiais">
+
+    <title>Republicar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FEED VERTICAL -->
+    <div id="feed" class="feed" aria-label="Feed de vídeos"></div>
+
+    <!-- TEMPLATE DO SLIDE -->
+    <template id="videoTemplate">
+        <section class="video-slide">
+            <video class="video-player"
+                   playsinline
+                   webkit-playsinline
+                   muted
+                   loop
+                   preload="metadata"></video>
+
+            <div class="action-bar">
+                <button class="action-btn share-btn" type="button" aria-label="Compartilhar">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="18" cy="5" r="3"></circle>
+                        <circle cx="6" cy="12" r="3"></circle>
+                        <circle cx="18" cy="19" r="3"></circle>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                    </svg>
+                </button>
+
+                <button class="action-btn sound-btn" type="button" aria-label="Alternar som">
+                    <svg class="icon-muted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                        <line x1="23" y1="9" x2="17" y2="15"></line>
+                        <line x1="17" y1="9" x2="23" y2="15"></line>
+                    </svg>
+                    <svg class="icon-sound" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="offer-popup" role="dialog" aria-live="polite" aria-label="Oferta especial">
+                <button class="close-button" type="button" aria-label="Fechar oferta">&times;</button>
+                <img class="product-image" src="" alt="">
+                <div class="offer-content">
+                    <span class="offer-label">OFERTA ESPECIAL</span>
+                    <h2 class="product-name"></h2>
+                    <p class="product-description"></p>
+                    <strong class="product-price"></strong>
+                    <a class="buy-button" href="#" target="_blank" rel="noopener noreferrer">COMPRAR AGORA</a>
+                </div>
+            </div>
+
+            <div class="swipe-hint"><span>Deslize para cima ↑</span></div>
+        </section>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
