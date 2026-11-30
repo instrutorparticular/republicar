@@ -1,0 +1,45 @@
+{
+  "videos": [
+    {
+      "video": "videos/video1.mp4",
+      "ofertas": [
+        {
+          "segundo": 5,
+          "duracao": 10,
+          "nome": "Produto A",
+          "descricao": "Aproveite esta oferta especial!",
+          "preco": "R$ 29,90",
+          "imagem": "assets/imagens/produto-a.jpg",
+          "link": "https://pay.kiwify.com.br/LINKA"
+        },
+        {
+          "segundo": 25,
+          "duracao": 10,
+          "nome": "Produto B",
+          "descricao": "Oferta relâmpago!",
+          "preco": "R$ 49,90",
+          "imagem": "assets/imagens/produto-b.jpg",
+          "link": "https://pay.kiwify.com.br/LINKB"
+        }
+      ]
+    },
+    {
+      "video": "videos/video2.mp4",
+      "ofertas": [
+        {
+          "segundo": 8,
+          "duracao": 12,
+          "nome": "Produto C",
+          "descricao": "Últimas unidades disponíveis!",
+          "preco": "R$ 79,90",
+          "imagem": "assets/imagens/produto-c.jpg",
+          "link": "https://pay.kiwify.com.br/LINKC"
+        }
+      ]
+    },
+    {
+      "video": "videos/video3.mp4",
+      "ofertas": []
+    }
+  ]
+}
